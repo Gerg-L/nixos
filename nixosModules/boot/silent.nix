@@ -25,10 +25,6 @@
       "splash" # Show splash
     ];
     consoleLogLevel = 3; # Only errors
-    initrd = {
-      verbose = false; # Less stage1 messages
-      systemd.enable = true; # Use systemd initrd
-    };
     # Hide grub (if it's being used)
     loader.grub.extraConfig = ''
       GRUB_TIMEOUT_STYLE=hidden
