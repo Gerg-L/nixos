@@ -14,9 +14,7 @@ in
       jdks = lib.mkOption {
         type = lib.types.listOf lib.types.package;
         default = [
-          pkgs.openjdk8
-          pkgs.openjdk17
-          pkgs.openjdk21
+          pkgs.javaPackages.compiler.temurin-bin.jdk-26
         ];
       };
     };
