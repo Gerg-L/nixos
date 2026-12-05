@@ -43,7 +43,6 @@
         "auto-allocate-uids"
         "ca-derivations"
         "cgroups"
-        "daemon-trust-override"
         "dynamic-derivations"
         "fetch-closure"
         "flakes"

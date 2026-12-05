@@ -14,7 +14,7 @@
       type = "github";
       owner = "NixOS";
       repo = "nix";
-      ref = "77ebda4a0515054d6144be3deee8863693dd2c4c";
+      ref = "e4ca1f8ec916739b51650e6edf052a6bad52a1e5";
  #     inputs.nixpkgs.follows = "stable";
     };
     #other
