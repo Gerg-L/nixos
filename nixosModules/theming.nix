@@ -20,29 +20,24 @@ in
           pkgs.quintom-cursor-theme
         ];
         etc = {
-          "xdg/gtk-4.0/settings.ini".text = ''
-            [Settings]
-            gtk-cursor-theme-name=Quintom_Ink
-            gtk-cursor-theme-size=16
-            gtk-font-name=Overpass 10
-            gtk-icon-theme-name=Flat-Remix-Blue-Dark
-            gtk-theme-name=Flat-Remix-GTK-Blue-Darkest
-          '';
-          "xdg/gtk-3.0/settings.ini".text = ''
-            [Settings]
-            gtk-cursor-theme-name=Quintom_Ink
-            gtk-cursor-theme-size=16
-            gtk-font-name=Overpass 10
-            gtk-icon-theme-name=Flat-Remix-Blue-Dark
-            gtk-theme-name=Flat-Remix-GTK-Blue-Darkest
-          '';
-          "xdg/gtk-2.0/gtkrc".text = ''
-            gtk-cursor-theme-name = "Quintom_Ink"
-            gtk-cursor-theme-size = 16
-            gtk-font-name = "Overpass 10"
-            gtk-icon-theme-name = "Flat-Remix-Blue-Dark"
-            gtk-theme-name = "Flat-Remix-GTK-Blue-Darkest"
-          '';
+          "xdg/gtk-4.0/settings.ini".text = lib.generators.toINI { } {
+            Settings = {
+              gtk-cursor-theme-name = "Quintom_Ink";
+              gtk-cursor-theme-size = 16;
+              gtk-font-name = "Overpass 10";
+              gtk-icon-theme-name = "Flat-Remix-Blue-Dark";
+              gtk-theme-name = "Flat-Remix-GTK-Blue-Darkest";
+            };
+          };
+          "xdg/gtk-3.0/settings.ini".text = lib.generators.toINI { } {
+            Settings = {
+              gtk-cursor-theme-name = "Quintom_Ink";
+              gtk-cursor-theme-size = 16;
+              gtk-font-name = "Overpass 10";
+              gtk-icon-theme-name = "Flat-Remix-Blue-Dark";
+              gtk-theme-name = "Flat-Remix-GTK-Blue-Darkest";
+            };
+          };
           "xdg/Xresources".text = ''
             Xcursor.size: 16
             Xcursor.theme: Quintom_Ink
