@@ -7,15 +7,15 @@
       repo = "nixpkgs";
       ref = "master";
     };
-    unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.xz";
-    stable.url = "https://channels.nixos.org/nixos-26.05/nixexprs.tar.xz";
+    unstable.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
+    stable.url = "https://channels.nixos.org/nixos-26.11/nixexprs.tar.zst";
     #nix itself
     nix = {
       type = "github";
       owner = "NixOS";
       repo = "nix";
       ref = "e4ca1f8ec916739b51650e6edf052a6bad52a1e5";
- #     inputs.nixpkgs.follows = "stable";
+      #     inputs.nixpkgs.follows = "stable";
     };
     #other
     nixos-generators = {
