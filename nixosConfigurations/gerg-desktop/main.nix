@@ -41,7 +41,7 @@
         xautoclick
         deadnix
         statix
-        vesktop
+        equibop
         gh
         nixfmt
         tidal-hifi
