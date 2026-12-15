@@ -25,6 +25,7 @@
     loader = {
       limine = {
         enable = true;
+        enableNg = true;
         biosSupport = false;
         efiSupport = true;
         maxGenerations = 10;
